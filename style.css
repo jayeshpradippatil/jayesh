@@ -1,0 +1,9 @@
+ 
+  body { background: burlywood; display: flex; justify-content: center; align-items: center; 
+height: 100vh; margin: 0; } 
+  .form-container { background: chocolate; padding: 70px; border-radius:8px; boxshadow:10px black; text-align: center; } 
+ 
+    .error { color: red; } 
+    form.ng-pristine.ng-invalid.ng-invalid-required { display: flex; flex-direction: column; } 
+    button { color: red; padding: 9px; border-radius: 20px; } 
+ 
